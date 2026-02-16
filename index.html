@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Syntix Guardian Privacy Policy</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:wght@400;600;700&family=Space+Grotesk:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-1: #eef6ff;
+      --bg-2: #fff3df;
+      --card: #ffffff;
+      --ink: #1f2937;
+      --muted: #536173;
+      --accent: #0b69c6;
+      --accent-2: #f2b84a;
+      --border: rgba(31, 41, 55, 0.11);
+      --shadow: 0 20px 45px rgba(17, 31, 50, 0.12);
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: "Source Serif 4", serif;
+      color: var(--ink);
+      line-height: 1.65;
+      background:
+        radial-gradient(circle at top left, var(--bg-1), transparent 48%),
+        radial-gradient(circle at bottom right, var(--bg-2), transparent 54%),
+        #f9fafc;
+    }
+
+    h1, h2, h3 {
+      font-family: "Space Grotesk", sans-serif;
+      letter-spacing: -0.02em;
+      margin: 0 0 0.6rem;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    a:hover { text-decoration: underline; }
+
+    .page {
+      max-width: 980px;
+      margin: 0 auto;
+      padding: 48px 20px 80px;
+      animation: fadeIn 0.8s ease-out;
+    }
+
+    .hero {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      padding: 34px 32px 24px;
+      box-shadow: var(--shadow);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      inset: auto -34% -42% -34%;
+      height: 175px;
+      background: linear-gradient(120deg, rgba(11, 105, 198, 0.2), rgba(242, 184, 74, 0.2));
+      filter: blur(12px);
+    }
+
+    .hero-content { position: relative; z-index: 1; }
+
+    .eyebrow {
+      font-family: "Space Grotesk", sans-serif;
+      font-size: 0.88rem;
+      text-transform: uppercase;
+      letter-spacing: 0.19em;
+      color: var(--muted);
+    }
+
+    .nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 18px;
+    }
+
+    .nav a {
+      padding: 8px 14px;
+      border-radius: 999px;
+      background: rgba(11, 105, 198, 0.09);
+      border: 1px solid rgba(11, 105, 198, 0.2);
+      color: var(--ink);
+      font-family: "Space Grotesk", sans-serif;
+      font-size: 0.92rem;
+    }
+
+    .section {
+      margin-top: 30px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 28px 28px 24px;
+      box-shadow: 0 12px 34px rgba(17, 31, 50, 0.08);
+    }
+
+    .section ul {
+      margin: 0;
+      padding-left: 21px;
+    }
+
+    .section li { margin-bottom: 8px; }
+
+    .meta {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      border-radius: 12px;
+      padding: 6px 12px;
+      border: 1px solid rgba(242, 184, 74, 0.45);
+      background: rgba(242, 184, 74, 0.16);
+      font-family: "Space Grotesk", sans-serif;
+      font-size: 0.9rem;
+    }
+
+    .note {
+      border-left: 4px solid var(--accent);
+      background: rgba(11, 105, 198, 0.06);
+      padding: 10px 12px;
+      border-radius: 10px;
+      margin-top: 12px;
+    }
+
+    footer {
+      margin-top: 30px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @media (max-width: 720px) {
+      .hero, .section { padding: 22px; }
+      .nav { gap: 8px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="hero">
+      <div class="hero-content">
+        <div class="eyebrow">Syntix Guardian</div>
+        <h1>Privacy Policy</h1>
+        <p>
+          This page explains what data Syntix Guardian processes, how permissions are used,
+          and how you can delete stored information.
+        </p>
+        <div class="nav">
+          <a href="#privacy-policy">Policy</a>
+          <a href="#permissions">Permissions</a>
+          <a href="#data-deletion">Data Deletion</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </div>
+    </header>
+
+    <section id="privacy-policy" class="section">
+      <h2>Privacy Policy</h2>
+      <p class="meta">Effective date: 2026-02-16</p>
+      <p>
+        Syntix Guardian is a browser extension focused on redirect safety, UX scam signal detection,
+        and permission control. Data is processed locally in your browser. We do not sell user data,
+        and we do not run advertising or cross-site tracking.
+      </p>
+
+      <h3>Data We Process</h3>
+      <ul>
+        <li>Redirect session logs and risk signals for visited pages.</li>
+        <li>Optional UX scan results for pages you scan or pages where protection is enabled.</li>
+        <li>Site permission timeline and temporary grant records.</li>
+        <li>Optional extension audit metadata only when audit mode is enabled by you.</li>
+        <li>Settings you choose (scan exclusions, retention, privacy toggles, blocked domains).</li>
+      </ul>
+
+      <h3>How Data Is Stored</h3>
+      <ul>
+        <li>Data is stored locally using browser storage (IndexedDB and extension storage).</li>
+        <li>By default, stored URLs are sanitized and query parameters are not kept.</li>
+        <li>You can enable or disable specific storage behaviors in extension settings.</li>
+      </ul>
+
+      <h3>How Data Is Used</h3>
+      <ul>
+        <li>To detect risky redirect behavior and suspicious UX patterns.</li>
+        <li>To display alerts, side panel event history, and local security explanations.</li>
+        <li>To apply your chosen permission and retention rules.</li>
+      </ul>
+
+      <div class="note">
+        Syntix Guardian does not require account registration and does not intentionally transmit
+        browsing logs to external analytics services.
+      </div>
+    </section>
+
+    <section id="permissions" class="section">
+      <h2>Permissions and Access</h2>
+      <ul>
+        <li><strong>Host access</strong>: optional and user-controlled; used for site-level scanning and redirect monitoring.</li>
+        <li><strong>activeTab / scripting</strong>: used to run scan logic on the active page when permitted.</li>
+        <li><strong>webRequest / declarativeNetRequest</strong>: used for redirect visibility and local blocking rules.</li>
+        <li><strong>contentSettings</strong>: used for permission timeline and temporary permission control.</li>
+        <li><strong>notifications</strong>: used for local security alerts.</li>
+        <li><strong>management (optional)</strong>: used only if you enable extension audit mode.</li>
+      </ul>
+    </section>
+
+    <section id="data-deletion" class="section">
+      <h2>Data Retention and Deletion</h2>
+      <ul>
+        <li>You can clear or reduce stored data using extension settings (retention and limits).</li>
+        <li>You can revoke optional permissions at any time in the extension settings page.</li>
+        <li>Uninstalling the extension removes locally stored extension data.</li>
+      </ul>
+    </section>
+
+    <section id="contact" class="section">
+      <h2>Contact</h2>
+      <p>
+        Developer: DigiSyntix<br>
+        Email: <a href="mailto:vlad161rs@gmail.com">vlad161rs@gmail.com</a>
+      </p>
+      <p>
+        If you need support or want to request policy clarification, contact by email.
+      </p>
+    </section>
+
+    <footer>
+      Syntix Guardian Privacy Page
+    </footer>
+  </div>
+</body>
+</html>
